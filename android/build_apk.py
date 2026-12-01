@@ -23,8 +23,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(ROOT)
 PACKAGE = 'com.designbynaren.trustissues'
 LABEL = 'Trust Issues'
-VERSION_CODE, VERSION_NAME = 11, '2.4'
-MIN_SDK, TARGET_SDK = 24, 34
+VERSION_CODE, VERSION_NAME = 12, '2.5'
+MIN_SDK, TARGET_SDK = 24, 36   # Google Play requires a recent target API level
 
 # android.R.attr / android.R.style ids (read from android.jar with javap)
 ATTR = {'theme': 0x01010000, 'label': 0x01010001, 'icon': 0x01010002, 'name': 0x01010003, 'exported': 0x01010010,
